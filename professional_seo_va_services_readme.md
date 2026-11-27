@@ -53,27 +53,6 @@ Below is the comprehensive breakdown of our **11 specialized SEO VA service tier
 
 ---
 
-## 🗂️ Repository Architecture
-
-```text
-dedicated-seo-va/
-├── 📁 01-outreach-and-pr/
-│   ├── b2b-lead-gen-sops.md
-│   └── digital-pr-templates.md
-├── 📁 02-ai-and-keyword-strategy/
-│   ├── geo-ai-search-checklist.md
-│   └── keyword-clustering-framework.md
-├── 📁 03-onpage-and-ecommerce/
-│   ├── ecommerce-product-seo-guide.md
-│   └── onpage-optimization-sop.md
-├── 📁 04-technical-and-local-seo/
-│   ├── gbp-local-ranking-playbook.md
-│   └── technical-audit-checklist.md
-└── 📄 README.md
-```
-
----
-
 ## 🛠️ Tech Stack & SEO Tools
 
 Our Virtual Assistants are proficient in industry-standard SEO, analytics, and outreach platforms:
@@ -83,22 +62,6 @@ Our Virtual Assistants are proficient in industry-standard SEO, analytics, and o
 * **On-Page & AI Optimization:** Surfer SEO, Yoast SEO, RankMath, ChatGPT / Claude / Perplexity (for GEO)
 * **Outreach & Lead Gen:** Hunter.io, Apollo.io, LinkedIn Sales Navigator, Pitchbox
 
----
-
-## 🚀 Getting Started
-
-To utilize the checklists and SOPs in this repository locally:
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-username/dedicated-seo-va.git
-
-# 2. Navigate into the project directory
-cd dedicated-seo-va
-
-# 3. Open the specific service SOP folder you need
-ls -la
-```
 
 ---
 
@@ -107,7 +70,7 @@ ls -la
 Looking to scale your organic traffic without the overhead of an in-house team? 
 
 * 🌐 **Website:** [OneMarketers - Dedicated SEO VA](https://onemarketers.com/services/dedicated-seo-va)
-* 📧 **Support:** `support@onemarketers.com`
+* 📧 **Support:** `hossainmodasser3@gmail.com`
 * 📅 **Custom Plans:** Basic, Standard, and Premium hourly tiers available for all 11 services.
 
 ---
